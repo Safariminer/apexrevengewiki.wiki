@@ -1,6 +1,12 @@
 MultiplyIncome(float) - multiplies income on money tick
+
 DirectMoneyAdd(int) - adds amount of money directly to money count
+
 MultiplyPrice(float) - multiplies price of every item
+
 GetLastPlacedTile() - Gets the id of the last placed tile
+
 SetBuff(int) - Sets buff to the id wanted
+
 SetDebuff(int) - Sets debuff to the id wanted
+
