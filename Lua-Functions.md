@@ -10,3 +10,9 @@ SetBuff(int) - Sets buff to the id wanted
 
 SetDebuff(int) - Sets debuff to the id wanted
 
+PlaceBlock(int tile, int x, int y) - Places block tile at x,y
+
+GetTileName(int) - returns the name of tile 
+
+GetTileDescription(int) - returns the description of tile
+
