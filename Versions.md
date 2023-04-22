@@ -16,5 +16,5 @@ All Apex Revenge era builds are available [here.](https://safariminer.itch.io/ap
 
 # The first era of IndieDB
 All builds are available [here.](https://www.indiedb.com/games/apex-revenge)
-* rl_apexcity_0_0_6_win64_alpha : raylib 4.0. PNG title instead of text title. Adds buffs as well as first buffs(boost, crabclaw, irresponsiblespending, no, nothing). Adds debuffs as well as first debuffs(moneygrab, no, responsible spending, unboost, nothing). Adds Lua. Adds splash image.
+* rl_apexcity_0_0_6_win64_alpha : raylib 4.0. PNG title instead of text title. Adds buffs as well as first buffs(boost, crabclaw, irresponsiblespending, no, nothing). Adds debuffs as well as first debuffs(moneygrab, no, responsible spending, unboost, nothing). Adds Lua. Adds splash image. Rewrites render engine code.
 * rl_apexcity_0_0_7_win64_alpha (coming soon) : Adds main menu music. Adds Day/Night. Adds partial controller support. Adds pause menu. Adds buff/debuff music. Modifies main menu layout.
